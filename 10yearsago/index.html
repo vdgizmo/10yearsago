@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leslie & the Nielsens - 10 Years Ago</title>
+<link rel="stylesheet" href="player-cd.css">
+</head>
+<body>
+
+<div id="stage">
+  <div id="book"></div>
+  <div id="single"></div>
+  <div id="counter"></div>
+  <div class="zone" id="prevZone"><span class="hint">‹</span></div>
+  <div class="zone" id="nextZone"><span class="hint">›</span></div>
+  <button id="plBtn" aria-expanded="false" aria-controls="playlist"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h14v2H3zm0 5h14v2H3zm0 5h9v2H3zm13-.5V9l5 3z"/></svg>Playlist</button>
+</div>
+
+<div id="plBack"></div>
+<section id="playlist" aria-label="Playlist do álbum">
+  <header>
+    <div><div id="plAlbum"></div><div id="plCount"></div></div>
+    <button id="plClose" title="Fechar" aria-label="Fechar">×</button>
+  </header>
+  <ul id="plList"></ul>
+</section>
+
+<div id="bar">
+  <div class="ctrl">
+    <button id="shuffle" title="Aleatório"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.6 9.2 5.4 4 4 5.4l5.2 5.2zM14.5 4l2 2L4 18.6 5.4 20 18 7.5l2 2V4zm.3 9.4-1.4 1.4 3.1 3.1-2 2H20v-5.5l-2 2z"/></svg></button>
+    <button id="prev" title="Voltar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zM9.5 12 18 6v12z"/></svg></button>
+    <button id="play" title="Play/Pausa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+    <button id="next" title="Avançar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h2v12h-2zM6 18V6l8.5 6z"/></svg></button>
+    <button id="repeat" title="Repetir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v3l4-4-4-4v3H5v6h2zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2z"/></svg></button>
+  </div>
+  <div id="info">
+    <div id="title">—</div>
+    <input type="range" id="seek" min="0" max="100" value="0" step="0.1">
+    <div id="time">0:00 / 0:00</div>
+  </div>
+  <div class="vol"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg></span><input type="range" id="vol" min="0" max="1" step="0.01" value="0.8"></div>
+</div>
+
+<div id="cd"><img id="cdImg" src="album/etiqueta.png" alt="" onerror="this.remove()"></div>
+<audio id="audio" preload="metadata"></audio>
+
+<script src="player-cd.js"></script>
+</body>
+</html>
