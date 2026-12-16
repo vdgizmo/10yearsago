@@ -6,7 +6,7 @@
 */
 const CONFIG = {
   etiqueta: 'album/etiqueta.png',
-  encarte: ['album/encarte/01.jpg','album/encarte/02.jpg','album/encarte/03.jpg','album/encarte/04.jpg',
+  encarte: ['album/encarte/01.jpg','album/encarte/04.jpg',
             'album/encarte/05.jpg','album/encarte/06.jpg','album/encarte/07.jpg','album/encarte/08.jpg',
             'album/encarte/09.jpg','album/encarte/10.jpg','album/encarte/11.jpg','album/encarte/12.jpg',
             'album/encarte/13.jpg','album/encarte/14.jpg','album/encarte/15.jpg','album/encarte/16.jpg',
